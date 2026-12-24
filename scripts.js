@@ -1,97 +1,57 @@
-document.addEventListener('DOMContentLoaded', async function() {
-  // Function to load HTML content into placeholders
-  async function loadSection(url, placeholderId) {
-    try {
-      const response = await fetch(url);
-      if (!response.ok) throw new Error(`Failed to load ${url}: ${response.statusText}`);
-      const data = await response.text();
-      const placeholder = document.getElementById(placeholderId);
-      if (placeholder) {
-        placeholder.innerHTML = data;
-        console.log(`Successfully loaded ${url} into ${placeholderId}`);
-      } else {
-        console.error(`Placeholder ${placeholderId} not found`);
-      }
-    } catch (error) {
-      console.error('Error loading section:', error);
-      document.getElementById(placeholderId).innerHTML = `<p>Error loading ${url}. Please try again later.</p>`;
-    }
+// Light/dark switch. Without a saved choice, the page follows the device setting.
+{
+  const root = document.documentElement;
+  const button = document.getElementById('theme-toggle');
+  const device = matchMedia('(prefers-color-scheme: dark)');
+  const isDark = () => root.dataset.theme ? root.dataset.theme === 'dark' : device.matches;
+  const label = () => { button.textContent = isDark() ? 'Light mode' : 'Dark mode'; };
+
+  button.addEventListener('click', () => {
+    root.dataset.theme = isDark() ? 'light' : 'dark';
+    try { localStorage.setItem('theme', root.dataset.theme); } catch (e) {}
+    label();
+  });
+  device.addEventListener('change', label);
+  label();
+  button.hidden = false;
+}
+
+// Fade the bottom of a scroll box while there is more to read
+const boxes = [...document.querySelectorAll('.scroll')];
+const fade = box => box.classList.toggle('more', box.scrollHeight - box.scrollTop - box.clientHeight > 4);
+{
+  const resized = new ResizeObserver(entries => entries.forEach(e => fade(e.target)));
+  for (const box of boxes) {
+    box.addEventListener('scroll', () => fade(box), { passive: true });
+    resized.observe(box);
+    fade(box);
   }
+}
 
-  // Load all sections sequentially
-  await loadSection('sidebar/readme.html', 'sidebar-placeholder');
-  await loadSection('about/info.html', 'about-placeholder');
-  await loadSection('about/education.html', 'educations-placeholder');
-  await loadSection('about/experiences.html', 'experiences-placeholder');
-  await loadSection('pubs/readme.html', 'publications-placeholder');
-  await loadSection('projects/readme.html', 'projects-placeholder');
-  await loadSection('news/readme.html', 'news-placeholder');
-
-  // Initialize functionality after loading
-  initializeFeatures();
-
-  function initializeFeatures() {
-    // Dark mode toggle
-    const themeToggle = document.getElementById('theme-toggle');
-    const themeIcon = themeToggle.querySelector('i');
-    const prefersDarkScheme = window.matchMedia('(prefers-color-scheme: dark)');
-    const savedTheme = localStorage.getItem('theme');
-
-    if (savedTheme === 'dark' || (!savedTheme && prefersDarkScheme.matches)) {
-      document.body.classList.add('dark-theme');
-      themeIcon.classList.replace('fa-moon', 'fa-sun');
-    }
-
-    themeToggle.addEventListener('click', () => {
-      document.body.classList.toggle('dark-theme');
-      if (document.body.classList.contains('dark-theme')) {
-        localStorage.setItem('theme', 'dark');
-        themeIcon.classList.replace('fa-moon', 'fa-sun');
-      } else {
-        localStorage.setItem('theme', 'light');
-        themeIcon.classList.replace('fa-sun', 'fa-moon');
-      }
+// Topic buttons for publications, built from the headings in the page.
+// Without JavaScript, every topic is listed in the same scroll box.
+{
+  const bar = document.getElementById('topics');
+  const papers = document.getElementById('papers');
+  const groups = [...papers.querySelectorAll('.group')];
+  const buttons = groups.map(group => {
+    const button = document.createElement('button');
+    const count = document.createElement('span');
+    button.type = 'button';
+    count.textContent = group.querySelectorAll('li').length;
+    button.append(group.querySelector('h3').textContent, count);
+    button.addEventListener('click', () => show(group));
+    bar.append(button);
+    return button;
+  });
+  const show = chosen => {
+    groups.forEach((group, i) => {
+      group.hidden = group !== chosen;
+      buttons[i].setAttribute('aria-pressed', group === chosen);
     });
-
-    // Intersection Observer for scroll animations
-    const animateOnScrollElements = document.querySelectorAll('.animate-on-scroll');
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('visible');
-        }
-      });
-    }, { threshold: 0.1 });
-
-    animateOnScrollElements.forEach(element => {
-      observer.observe(element);
-    });
-
-    // Back to top button
-    const backToTopButton = document.getElementById('backToTop');
-    window.addEventListener('scroll', () => {
-      if (window.scrollY > 300) {
-        backToTopButton.classList.add('visible');
-      } else {
-        backToTopButton.classList.remove('visible');
-      }
-    });
-
-    backToTopButton.addEventListener('click', () => {
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-    });
-
-    // Smooth scrolling for anchor links
-    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-      anchor.addEventListener('click', function(e) {
-        e.preventDefault();
-        const targetId = this.getAttribute('href');
-        if (targetId === '#') return;
-        const targetElement = document.querySelector(targetId);
-        if (targetElement) {
-          targetElement.scrollIntoView({ behavior: 'smooth' });
-        }
-      });
-    });
-  }
-});
+    papers.scrollTop = 0;
+    fade(papers);
+  };
+  bar.hidden = false;
+  show(groups[0]);
+}

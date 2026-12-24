@@ -1,56 +1,247 @@
-<!DOCTYPE HTML>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-  <title>Teslim Olayiwola | Chemical Engineering</title>
-  <meta name="author" content="Teslim Olayiwola">
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Teslim Olayiwola holds a PhD in Chemical Engineering from Louisiana State University, MS in Petroleum Engineering from African University of Science & Technology and BS in Chemical Engineering from Ladoke Akintola University of Technology.">
-  
-  <link rel="stylesheet" type="text/css" href="styles.css">
-  <link rel="icon" type="image/jpg" href="data/images/author.jpg">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <title>Teslim Olayiwola | Research Scientist</title>
+  <meta name="author" content="Teslim Olayiwola">
+  <meta name="description" content="Teslim Olayiwola is a Research Scientist at Oxy, advancing direct air capture with AI and computational chemistry. PhD in Chemical Engineering, Louisiana State University.">
+  <link rel="canonical" href="https://teslim404.com/">
+  <meta property="og:type" content="profile">
+  <meta property="og:url" content="https://teslim404.com/">
+  <meta property="og:title" content="Teslim Olayiwola | Research Scientist">
+  <meta property="og:description" content="Advancing direct air capture with AI and computational chemistry.">
+  <meta property="og:image" content="https://teslim404.com/data/images/author.jpg">
+  <link rel="icon" type="image/jpeg" href="data/images/author.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700;800&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    // Apply a saved theme before first paint
+    try { const t = localStorage.getItem('theme'); if (t === 'dark' || t === 'light') document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
 </head>
-
 <body>
-  <!-- Theme Toggle Button -->
-  <div class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
-    <i class="fas fa-moon"></i>
-  </div>
+  <a class="skip" href="#main">Skip to content</a>
 
-  <!-- Back to top button -->
-  <div class="back-to-top" id="backToTop">
-    <i class="fas fa-arrow-up"></i>
-  </div>
-  
-  <!-- Sidebar Placeholder -->
-  <div id="sidebar-placeholder">
-    <p>Loading sidebar...</p>
-  </div>
-  
-  <!-- Main Content -->
-  <main class="main-content">
-    <div id="about-placeholder">
-      <p>Loading about section...</p>
+  <header class="hero" id="about">
+    <nav class="band nav" aria-label="Main">
+      <div class="links">
+        <a href="#experiences">Experience</a>
+        <a href="#publications">Publications</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <button id="theme-toggle" type="button" hidden>Dark mode</button>
+    </nav>
+
+    <div class="band intro">
+      <div class="words">
+        <h1>Teslim Olayiwola</h1>
+        <p class="lead">I'm a Research Scientist at Oxy in Houston, advancing direct air capture with AI and computational chemistry.</p>
+        <p>I hold a PhD in Chemical Engineering from Louisiana State University, where I built multi-scale models of electrochemical separations, from the membrane material up to the whole process.</p>
+        <p class="actions">
+          <a class="button" href="https://www.linkedin.com/in/teslim404/">LinkedIn</a>
+          <a class="button line" href="https://scholar.google.com/citations?user=ao5QlMgAAAAJ&hl=en">Google Scholar</a>
+          <a class="button line" href="https://github.com/enthusiasticteslim">GitHub</a>
+        </p>
+      </div>
+      <!-- A carbon dioxide molecule, with the portrait as the carbon atom -->
+      <div class="molecule">
+        <svg viewBox="0 0 600 520" aria-hidden="true">
+          <defs>
+            <radialGradient id="ox" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#ff7a68"/><stop offset=".55" stop-color="#e2382d"/><stop offset="1" stop-color="#a81c1c"/></radialGradient>
+            <radialGradient id="ca" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#5c6684"/><stop offset="1" stop-color="#1b2238"/></radialGradient>
+            <g id="co2"><path d="M-46-5H46M-46 5H46" stroke="#cfdcff" stroke-width="4"/><circle cx="-48" r="19" fill="url(#ox)"/><circle cx="48" r="19" fill="url(#ox)"/><circle r="23" fill="url(#ca)"/></g>
+          </defs>
+          <use href="#co2" transform="translate(120 105) rotate(28) scale(.8)" opacity=".6"/>
+          <use href="#co2" transform="translate(500 420) rotate(-62) scale(.95)" opacity=".75"/>
+          <use href="#co2" transform="translate(255 40) rotate(-12) scale(.5)" opacity=".4"/>
+          <use href="#co2" transform="translate(300 485) rotate(8) scale(.55)" opacity=".45"/>
+          <g transform="translate(300 260) rotate(-24)">
+            <path d="M-235-20H235M-235 20H235" stroke="#e4ebff" stroke-width="15"/>
+            <circle cx="-225" r="72" fill="url(#ox)"/><circle cx="225" r="72" fill="url(#ox)"/>
+          </g>
+          <circle cx="300" cy="260" r="148" fill="#e4ebff"/>
+          <g fill="#fff" font-size="58" font-weight="700" text-anchor="middle"><text x="94" y="371">O</text><text x="506" y="189">O</text></g>
+        </svg>
+        <img src="data/images/author.jpg" width="600" height="600" alt="Portrait of Teslim Olayiwola">
+      </div>
     </div>
-    <div id="educations-placeholder">
-      <p>Loading educations...</p>
-    </div>
-    <div id="experiences-placeholder">
-      <p>Loading work experiences...</p>
-    </div>
-    <div id="publications-placeholder">
-      <p>Loading publications...</p>
-    </div>
-    <div id="projects-placeholder">
-      <p>Loading projects...</p>
-    </div>
-    <div id="news-placeholder">
-      <p>Loading news...</p>
-    </div>
+  </header>
+
+  <main id="main">
+    <section class="band" id="experiences">
+      <h2>Experience</h2>
+      <div class="scroll" tabindex="0" role="region" aria-label="Experience, scrollable">
+      <ol class="rows">
+        <li class="now">
+          <p class="when">Sep 2025 – present<span>Houston, Texas</span></p>
+          <div>
+            <h3>Research Scientist, <a href="https://www.oxy.com/">Oxy</a></h3>
+            <p>Advancing direct air capture with AI and computational chemistry.</p>
+          </div>
+        </li>
+        <li>
+          <p class="when">Feb – Aug 2025<span>Remote</span></p>
+          <div>
+            <h3>Data Scientist (contract), <a href="https://www.corteva.com/">Corteva Agriscience</a></h3>
+            <p>Researched reinforcement learning for continuous flow technology and experiment design. Developed process models using mathematical modeling and process simulators.</p>
+          </div>
+        </li>
+        <li>
+          <p class="when">Jan 2022 – Jan 2025<span>Baton Rouge, Louisiana</span></p>
+          <div>
+            <h3>Doctoral Candidate and Graduate Research Assistant, <a href="https://www.lsu.edu/eng/che/">Louisiana State University</a></h3>
+            <p>Combined first-principles modeling, molecular dynamics, machine learning and optimization to design membranes, surfactants and electrochemical separation processes. Advised by Professors Jose Romagnoli and Revati Kumar.</p>
+          </div>
+        </li>
+        <li>
+          <p class="when">May – Aug 2023<span>Michigan</span></p>
+          <div>
+            <h3>Data Science Intern, <a href="https://www.dow.com/">Dow Chemical</a></h3>
+            <p>Built structure–property models for surfactant formulation using graph neural networks and transformers, and automated the collection of chemical data from laboratory reports.</p>
+          </div>
+        </li>
+        <li>
+          <p class="when">May – Dec 2021<span>Baton Rouge, Louisiana</span></p>
+          <div>
+            <h3>Doctoral Research Assistant, Louisiana State University</h3>
+            <p>Developed a synthesis protocol for uniform, ultra-small (&lt;3 nm) platinum alloy catalysts in Professor Kunlun Ding's group.</p>
+          </div>
+        </li>
+        <li>
+          <p class="when">Jan 2019 – Dec 2020<span>Saudi Arabia</span></p>
+          <div>
+            <h3>Research Assistant, Dhahran Techno Valley</h3>
+            <p>Used molecular dynamics and density functional theory to study polymers for high-temperature, high-salinity conditions and the interaction of kerogen with water.</p>
+          </div>
+        </li>
+        <li>
+          <p class="when">Aug – Dec 2018<span>Nigeria</span></p>
+          <div>
+            <h3>Graduate Analyst Intern, Chevron</h3>
+            <p>Developed a predictive model for gas production and improved gas flow tracking with PipeSim and JMP.</p>
+          </div>
+        </li>
+      </ol>
+      <p class="also"><strong>Earlier:</strong> Teaching Assistant, Abubakar Tafawa Balewa University (2017 – 2018); Process Engineering Intern, Opex Oil &amp; Gas Resources (2014 – 2015).</p>
+      </div>
+    </section>
+
+    <section class="band" id="publications">
+      <div class="head">
+        <h2>Publications</h2>
+        <a href="https://scholar.google.com/citations?user=ao5QlMgAAAAJ&hl=en">Full list on Google Scholar</a>
+      </div>
+      <div class="library">
+        <div class="topics" id="topics" role="group" aria-label="Choose a topic" hidden></div>
+        <div class="scroll" id="papers" tabindex="0" role="region" aria-label="Publications, scrollable">
+      <div class="group">
+        <h3>Electrochemical separations and membranes</h3>
+        <ol class="rows pubs">
+          <li><p class="when">2025</p><div><h4><a href="https://doi.org/10.69997/sct.163984">Physics-informed data-driven control of electrochemical separation processes</a></h4><p><b>T. Olayiwola</b>, K. Territo, J. Romagnoli. <i>Systems and Control Transactions</i> (ESCAPE 35)</p></div></li>
+          <li><p class="when">2025</p><div><h4><a href="https://doi.org/10.1021/acs.iecr.4c02469">Graph-based modeling and molecular dynamics for ion activity coefficient prediction in polymeric ion-exchange membranes</a></h4><p>P. Naghshnejad, G. Theis Marchan, <b>T. Olayiwola</b>, R. Kumar, J. Romagnoli. <i>Industrial &amp; Engineering Chemistry Research</i></p></div></li>
+          <li><p class="when">2024</p><div><h4><a href="https://pubs.acs.org/doi/10.1021/acsestengg.4c00405">Synergizing data-driven and knowledge-based hybrid models for ionic separations</a></h4><p><b>T. Olayiwola</b>, L. Briceno-Mena, C. Arges, J. Romagnoli. <i>ACS ES&amp;T Engineering</i></p></div></li>
+          <li><p class="when">2024</p><div><h4><a href="https://doi.org/10.1021/acs.iecr.4c01171">Empowering capacitive devices: harnessing transfer learning for enhanced data-driven optimization</a></h4><p><b>T. Olayiwola</b>, R. Kumar, J. Romagnoli. <i>Industrial &amp; Engineering Chemistry Research</i></p></div></li>
+          <li><p class="when">2023</p><div><h4><a href="https://doi.org/10.1021/acs.iecr.3c00636">Determining ion activity coefficients in ion-exchange membranes with machine learning and molecular dynamics simulations</a></h4><p>K. Gallage Dona (equal), <b>T. Olayiwola</b> (equal), L. Briceno-Mena, C. Arges, R. Kumar, J. Romagnoli. <i>Industrial &amp; Engineering Chemistry Research</i></p></div></li>
+          <li><p class="when">2023</p><div><h4><a href="https://doi.org/10.1016/B978-0-443-15274-0.50231-6">Feature embedding of molecular dynamics-based descriptors for modeling electrochemical separation processes</a></h4><p>K. Gallage Dona, <b>T. Olayiwola</b>, L. Briceno-Mena, C. Arges, R. Kumar, J. Romagnoli. <i>Computer Aided Chemical Engineering</i></p></div></li>
+        </ol>
+      </div>
+      <div class="group">
+        <h3>AI and molecular modeling for chemistry</h3>
+        <ol class="rows pubs">
+          <li><p class="when">2026</p><div><h4>Toward harnessing AI for surfactant chemistry: prediction of critical micelle concentration</h4><p>G. Theis Marchan, T. O. Balogun, K. Territo, D. Das, <b>T. Olayiwola</b>, R. Kumar, J. Romagnoli. <i>Computational Materials Science</i></p></div></li>
+          <li><p class="when">2024</p><div><h4><a href="https://doi.org/10.1021/acs.iecr.4c00401">Surfactant-specific AI-driven molecular design: integrating generative models, predictive modeling, and reinforcement learning for tailored surfactant synthesis</a></h4><p>M. Nnadili, A. Okafor, <b>T. Olayiwola</b>, D. Akinpelu, R. Kumar, J. Romagnoli. <i>Industrial &amp; Engineering Chemistry Research</i></p></div></li>
+          <li><p class="when">2024</p><div><h4>Combining predictive models and reinforcement learning for tailored molecule generation</h4><p>M. Nnadili, A. Okafor, D. Akinpelu, <b>T. Olayiwola</b>, J. Romagnoli. <i>Computer Aided Chemical Engineering</i></p></div></li>
+          <li><p class="when">2024</p><div><h4><a href="https://arxiv.org/abs/2411.15221">Reflections from the 2024 Large Language Model (LLM) Hackathon for Applications in Materials Science and Chemistry</a></h4><p>Y. Zimmermann, A. Bazgir, Z. Afzal, … <b>T. Olayiwola</b>, … B. Blaiszik. <i>arXiv</i></p></div></li>
+          <li><p class="when">2021</p><div><h4><a href="https://doi.org/10.1016/j.fluid.2020.112898">Application of artificial intelligence-based predictive methods in ionic liquid studies: a review</a></h4><p>F. Yusuf, <b>T. Olayiwola</b>, C. Afagwu. <i>Fluid Phase Equilibria</i></p></div></li>
+          <li><p class="when">2020</p><div><h4><a href="https://doi.org/10.1016/j.fluid.2020.112587">Modeling the acentric factor of binary and ternary mixtures of ionic liquids using advanced intelligent systems</a></h4><p><b>T. Olayiwola</b>, O. Ogolo, F. Yusuf. <i>Fluid Phase Equilibria</i></p></div></li>
+          <li><p class="when">2020</p><div><h4><a href="https://doi.org/10.1016/j.molliq.2019.112224">Molecular simulation of kerogen-water interaction: theoretical insights into maturity</a></h4><p>L. Lawal, <b>T. Olayiwola</b>, S. Abdel-Azeim, M. Mahmoud, A. Onawole, M. S. Kamal. <i>Journal of Molecular Liquids</i></p></div></li>
+        </ol>
+      </div>
+      <div class="group">
+        <h3>Subsurface energy, carbon storage and materials</h3>
+        <ol class="rows pubs">
+          <li><p class="when">2021</p><div><h4><a href="https://doi.org/10.1007/s13202-020-01028-7">Carbon dioxide sequestration in underground formations: review of experimental, modeling, and field studies</a></h4><p>S. Kalam, <b>T. Olayiwola</b>, M. M. Al-Rubaii, B. I. Amaechi, M. S. Jamal, A. A. Awotunde. <i>Journal of Petroleum Exploration and Production Technology</i></p></div></li>
+          <li><p class="when">2021</p><div><h4><a href="https://doi.org/10.1007/s00521-021-06306-x">Evolving strategies for shear wave velocity estimation: smart and ensemble modeling approach</a></h4><p><b>T. Olayiwola</b>, Z. Tariq, A. Abdulraheem, M. Mahmoud. <i>Neural Computing and Applications</i></p></div></li>
+          <li><p class="when">2021</p><div><h4><a href="https://doi.org/10.1016/j.petlm.2020.07.008">A data-driven approach to predict compressional and shear wave velocities in reservoir rocks</a></h4><p><b>T. Olayiwola</b>, O. A. Sanuade. <i>Petroleum</i></p></div></li>
+          <li><p class="when">2021</p><div><h4><a href="https://doi.org/10.1007/s12182-020-00505-2">A review of pressure transient analysis in reservoirs with natural fractures, vugs and/or caves</a></h4><p>I. Mohammed, <b>T. Olayiwola</b>, M. Alkathim, A. A. Awotunde, S. F. Alafnan. <i>Petroleum Science</i></p></div></li>
+          <li><p class="when">2021</p><div><h4><a href="https://doi.org/10.1016/j.jngse.2021.103987">Insights into the application of surfactants and nanomaterials as shale inhibitors for water-based drilling fluid: a review</a></h4><p>N. S. Muhammed, <b>T. Olayiwola</b>, S. Elkatatny, B. Haq, S. Patil. <i>Journal of Natural Gas Science and Engineering</i></p></div></li>
+          <li><p class="when">2021</p><div><h4><a href="https://doi.org/10.1016/j.petrol.2021.109043">A review on clay chemistry, characterization and shale inhibitors for water-based drilling fluids</a></h4><p>N. S. Muhammed, <b>T. Olayiwola</b>, S. Elkatatny. <i>Journal of Petroleum Science and Engineering</i></p></div></li>
+          <li><p class="when">2021</p><div><h4><a href="https://doi.org/10.1016/j.conbuildmat.2021.124152">Data-driven model for ternary-blend concrete compressive strength prediction using machine learning approach</a></h4><p>B. Salami, <b>T. Olayiwola</b>, T. A. Oyehan, I. Raji. <i>Construction and Building Materials</i></p></div></li>
+          <li><p class="when">2020</p><div><h4><a href="https://pure.kfupm.edu.sa/en/publications/a-new-mathematical-workflow-to-predict-permeability-variation-usi/">A new mathematical workflow to predict permeability variation using flowing gas material balance</a></h4><p>B. Haq, D. A. Al Shehri, I. Mohammed, <b>T. Olayiwola</b>, N. S. Muhammed, Z. Hasan. <i>Offshore Technology Conference Asia</i></p></div></li>
+          <li><p class="when">2020</p><div><h4><a href="https://pure.kfupm.edu.sa/en/publications/machine-learning-approach-to-predict-variations-of-compressional-/">Machine learning approach to predict variations of compressional wave velocity as function of pressure in carbonates</a></h4><p><b>T. Olayiwola</b>, A. El-Husseiny, M. Mahmoud, A. W. Ali. <i>Fifth EAGE Workshop on Rock Physics</i></p></div></li>
+          <li><p class="when">2017</p><div><h4>Application of artificial neural network to estimate permeability from nuclear magnetic resonance log</h4><p><b>T. Olayiwola</b>. <i>SPE Annual Technical Conference and Exhibition</i></p></div></li>
+        </ol>
+      </div>
+      <div class="group">
+        <h3>Conference presentations</h3>
+        <ol class="rows pubs">
+          <li><p class="when">2024</p><div><h4>Enhancing electrochemical deionization optimization through integrated physics and machine learning models</h4><p><b>T. Olayiwola</b>, J. Romagnoli. <i>AIChE Annual Meeting</i></p></div></li>
+          <li><p class="when">2024</p><div><h4>Integrating data-driven and knowledge-based methodologies: designing a framework for chemical process modeling</h4><p><b>T. Olayiwola</b>. <i>AIChE Annual Meeting</i></p></div></li>
+          <li><p class="when">2024</p><div><h4>Can transfer learning assist in resolving missing data for enhanced data-driven optimization?</h4><p><b>T. Olayiwola</b>, J. Romagnoli. <i>AIChE Annual Meeting</i></p></div></li>
+          <li><p class="when">2024</p><div><h4><a href="https://proceedings.aiche.org/conferences/aiche-spring-meeting-and-global-congress-on-process-safety/2024/proceeding/paper/166c-integrating-physics-and-machine-learning-hybrid-modeling-approach-electrochemical-separation">Integrating physics and machine learning: a hybrid modeling approach for electrochemical separation</a></h4><p><b>T. Olayiwola</b>, R. Kumar, C. Arges, J. Romagnoli. <i>AIChE Spring Meeting</i></p></div></li>
+          <li><p class="when">2024</p><div><h4><a href="https://proceedings.aiche.org/conferences/aiche-spring-meeting-and-global-congress-on-process-safety/2024/proceeding/paper/129b-determining-ion-activity-coefficient-using-graph-convolutional-neural-networks-ion-exchange">Determining ion activity coefficient using graph convolutional neural networks in ion-exchange membranes</a></h4><p>P. Naghshnejad, <b>T. Olayiwola</b>, G. Theis Marchan, J. Romagnoli, R. Kumar. <i>AIChE Spring Meeting</i></p></div></li>
+          <li><p class="when">2023</p><div><h4>Automated synthesis of hybrid models for ionic separations</h4><p><b>T. Olayiwola</b>, L. Briceno-Mena, T. Kulkarni, C. Arges, R. Kumar, J. Romagnoli. <i>AIChE Annual Meeting</i></p></div></li>
+        </ol>
+      </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band tint" id="education">
+      <div class="three">
+        <div>
+          <h2>Education</h2>
+          <div class="scroll" tabindex="0" role="region" aria-label="Education, scrollable">
+          <ul class="plain">
+            <li><h3>PhD, Chemical Engineering</h3><p>Louisiana State University, 2021 – 2025<br>Minor in Computer Science. Dissertation: <a href="https://repository.lsu.edu/gradschool_dissertations/6781">Multi-Scale Modeling of Electrochemical Separation: From Material Modeling to Process Optimization</a> (<a href="data/pdf/2024_AICHE_Industry_Candidate.pdf">research poster, PDF</a>)</p></li>
+            <li><h3>MSc, Petroleum Engineering</h3><p>African University of Science and Technology, 2016 – 2017<br>Thesis: Optimization of Infill Wells in Heterogeneous Reservoirs Using a Genetic Algorithm</p></li>
+            <li><h3>BTech, Chemical Engineering</h3><p>Ladoke Akintola University of Technology, 2011 – 2015<br>Best graduating student in the department</p></li>
+          </ul>
+          </div>
+        </div>
+        <div>
+          <h2>Skills</h2>
+          <div class="scroll" tabindex="0" role="region" aria-label="Skills, scrollable">
+          <ul class="plain">
+            <li><h3>Computational chemistry</h3><p>Molecular dynamics, DFT, GROMACS, LAMMPS, Gaussian, RDKit</p></li>
+            <li><h3>Machine learning</h3><p>PyTorch, scikit-learn, DGL, graph neural networks, generative models, reinforcement learning</p></li>
+            <li><h3>Process modeling</h3><p>Aspen Plus, HYSYS, Pyomo, optimization, experimental design</p></li>
+            <li><h3>Software</h3><p>Python, MATLAB, SQL, Docker, AWS, MLflow, Streamlit</p></li>
+          </ul>
+          </div>
+        </div>
+        <div id="news">
+          <h2>Awards and service</h2>
+          <div class="scroll" tabindex="0" role="region" aria-label="Awards and service, scrollable">
+      <ol class="rows short">
+        <li><p class="when">2024</p><p>3rd of 30 submissions, BPX Machine Learning Challenge</p></li>
+        <li><p class="when">2024</p><p>Senator, LSU Student Government</p></li>
+        <li><p class="when">2023 – 2024</p><p>Selected for the 3M RISE, Dow BEST, Corteva Delta and Merck Emerging Talent symposia</p></li>
+        <li><p class="when">2023</p><p>First corresponding-author paper named <a href="data/images/topCited_paper.png">one of the journal's most cited of the past three years</a></p></li>
+        <li><p class="when">2022 – 2023</p><p>Vice President of the LSU Chemical Engineering and African graduate student associations, and mentor in the LSU Genesis program</p></li>
+        <li><p class="when">2017</p><p>1st place, Society of Petroleum Engineers African Regional Paper Contest</p></li>
+      </ol>
+      <p class="also"><strong>Honors:</strong> Phi Kappa Phi, Omicron Delta Kappa, George Daniel PhD Fellowship.</p>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
-  
-  <!-- JavaScript -->
+
+  <footer class="band deep" id="contact">
+    <h2>Get in touch</h2>
+    <p class="foot-links">
+      <a href="https://www.linkedin.com/in/teslim404/">LinkedIn</a>
+      <a href="https://scholar.google.com/citations?user=ao5QlMgAAAAJ&hl=en">Google Scholar</a>
+      <a href="https://github.com/enthusiasticteslim">GitHub</a>
+      <a href="https://twitter.com/teslim404">X (Twitter)</a>
+    </p>
+    <p class="fine">This is a personal site. Views are my own and not those of my employer.</p>
+  </footer>
   <script src="scripts.js"></script>
 </body>
 </html>
