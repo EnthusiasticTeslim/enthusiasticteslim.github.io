@@ -6,7 +6,7 @@ It is a static page with no build step:
 
 - `index.html`: all content
 - `styles.css`: layout and the light and dark themes
-- `scripts.js`: the light/dark switch
+- `scripts.js`: the light/dark switch, scroll boxes and publication topic buttons
 - `data/`: images and the research poster
 
 To preview it, open `index.html` in a browser.
