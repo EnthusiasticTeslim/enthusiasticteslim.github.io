@@ -99,7 +99,6 @@ a:hover { text-decoration-thickness: 2px; }
 .plain li + li { margin-top: 16px; }
 .plain p { margin-top: 4px; color: var(--soft); }
 
-.mail { font-size: clamp(21px, 3.4vw, 38px); font-weight: 700; overflow-wrap: anywhere; }
 .foot-links { display: flex; flex-wrap: wrap; gap: 0 28px; margin-top: 8px; }
 .foot-links a { display: inline-flex; align-items: center; min-height: 44px; }
 .fine { margin-top: 12px; font-size: 15px; color: var(--field-soft); }
